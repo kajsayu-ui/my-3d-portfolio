@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D 产品设计师 | 个人简历</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<div id="project-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+        <div id="modal-body">
+            <img id="modal-img" src="" alt="大图预览">
+            <div class="modal-text">
+                <h2 id="modal-title">作品标题</h2>
+                <p id="modal-desc">这里是详细的设计说明...</p>
+                <div class="tech-specs">
+                    <span>软件: Rhino + KeyShot</span>
+                    <span>类型: 工业设计</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <nav>
+        <div class="logo">STUDIO 3D</div>
+        <div class="nav-links">
+            <button onclick="showPage('portfolio')">作品集</button>
+            <button onclick="showPage('about')">关于我</button>
+            <button onclick="showPage('contact')">联系我</button>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <section id="portfolio" class="page active">
+            <h2>精选作品 Portfolio</h2>
+            <div class="portfolio-grid">
+                <div class="work-card">
+                    <img src="https://picsum.photos/seed/render1/600/400" alt="渲染作品1">
+                    <div class="info">
+                        <h3>智能穿戴设备</h3>
+                        <p>使用 C4D + Octane 渲染</p>
+                    </div>
+                </div>
+                <div class="work-card highlight">
+                    <div class="iframe-placeholder">
+                        <p>3D 交互模型预览区 (Sketchfab)</p>
+                    </div>
+                    <div class="info">
+                        <h3>工业零件展示</h3>
+                        <p>支持实时旋转缩放</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <img src="https://picsum.photos/seed/render2/600/400" alt="渲染作品2">
+                    <div class="info">
+                        <h3>极简家居设计</h3>
+                        <p>Rhino 建模作品</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="page">
+            <h2>关于我 About</h2>
+            <div class="about-container">
+                <p>你好！我是一名深耕 3D 产品领域的视觉设计师。我热衷于通过数字建模与写实渲染，将工业构思转化为具有冲击力的视觉作品。</p>
+                <ul class="skills">
+                    <li>建模：Rhino, Blender, SolidWorks</li>
+                    <li>渲染：KeyShot, Octane, Redshift</li>
+                    <li>后期：After Effects, Photoshop</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="page">
+            <h2>联系我 Contact</h2>
+            <div class="contact-box">
+                <p>期待与你的合作！</p>
+                <p>Email: design@example.com</p>
+                <p>微信: Designer_3D</p>
+            </div>
+        </section>
+    </main>
+
+    <script type="importmap">
+        { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
